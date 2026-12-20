@@ -1,0 +1,6 @@
+{
+  "name": "Bastion Zero",
+  "description": "Offline-capable 5v5 3D tactical first-person shooter set in a sunlit coastal fortress, built for smooth 60 FPS mobile and desktop play with Capacitor Android packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

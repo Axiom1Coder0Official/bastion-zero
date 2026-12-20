@@ -1,0 +1,24 @@
+{
+  "appId": "com.tactical.arena",
+  "appName": "Bastion Zero",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#0e151b"
+  },
+  "plugins": {
+    "ScreenOrientation": {
+      "default": "landscape"
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DARK"
+    }
+  }
+}
